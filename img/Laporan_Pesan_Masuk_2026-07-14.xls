@@ -1,0 +1,116 @@
+<!-- Membuat struktur tabel HTML biasa yang otomatis diconvert oleh Excel -->
+<table border="1">
+    <thead>
+        <tr style="background-color: #1e293b; color: white; font-weight: bold;">
+            <th>NO</th>
+            <th>NAMA KLIEN</th>
+            <th>EMAIL</th>
+            <th>TELEPON</th>
+            <th>ALAMAT</th>
+            <th>ISI PESAN</th>
+            <th>TANGGAL MASUK</th>
+        </tr>
+    </thead>
+    <tbody>
+                                    <tr>
+                    <td style="text-align: center;">1</td>
+                    <td>angga</td>
+                    <td>askjsa</td>
+                    <!-- Tanda kutip satu (') di depan nomor telepon agar Excel tidak memotong angka 0 di depan -->
+                    <td style="vnd.ms-excel.numberformat:@">'1928039128</td>
+                    <td>asidmas</td>
+                    <td>akjdakasn</td>
+                    <td></td>
+                </tr>
+                            <tr>
+                    <td style="text-align: center;">2</td>
+                    <td>angga</td>
+                    <td>askjsa</td>
+                    <!-- Tanda kutip satu (') di depan nomor telepon agar Excel tidak memotong angka 0 di depan -->
+                    <td style="vnd.ms-excel.numberformat:@">'1928039128</td>
+                    <td>asidmas</td>
+                    <td>akjdakasn</td>
+                    <td></td>
+                </tr>
+                            <tr>
+                    <td style="text-align: center;">3</td>
+                    <td>angga</td>
+                    <td>askjsa</td>
+                    <!-- Tanda kutip satu (') di depan nomor telepon agar Excel tidak memotong angka 0 di depan -->
+                    <td style="vnd.ms-excel.numberformat:@">'1928039128</td>
+                    <td>asidmas</td>
+                    <td>akjdakasn</td>
+                    <td></td>
+                </tr>
+                            <tr>
+                    <td style="text-align: center;">4</td>
+                    <td>kjn</td>
+                    <td>kjnkl</td>
+                    <!-- Tanda kutip satu (') di depan nomor telepon agar Excel tidak memotong angka 0 di depan -->
+                    <td style="vnd.ms-excel.numberformat:@">'8999999999</td>
+                    <td>kjnkn</td>
+                    <td>uyyuuyu</td>
+                    <td></td>
+                </tr>
+                            <tr>
+                    <td style="text-align: center;">5</td>
+                    <td>anga9ushco</td>
+                    <td>lkascnlas</td>
+                    <!-- Tanda kutip satu (') di depan nomor telepon agar Excel tidak memotong angka 0 di depan -->
+                    <td style="vnd.ms-excel.numberformat:@">'821312312312</td>
+                    <td>alskcals</td>
+                    <td>lksanasndlaksndl</td>
+                    <td></td>
+                </tr>
+                            <tr>
+                    <td style="text-align: center;">6</td>
+                    <td>anga9ushco</td>
+                    <td>lkascnlas</td>
+                    <!-- Tanda kutip satu (') di depan nomor telepon agar Excel tidak memotong angka 0 di depan -->
+                    <td style="vnd.ms-excel.numberformat:@">'82131221211</td>
+                    <td>alskcals</td>
+                    <td>skjfnfa</td>
+                    <td></td>
+                </tr>
+                            <tr>
+                    <td style="text-align: center;">7</td>
+                    <td>Angga TheDev</td>
+                    <td>anggaagustio8@gmail.com</td>
+                    <!-- Tanda kutip satu (') di depan nomor telepon agar Excel tidak memotong angka 0 di depan -->
+                    <td style="vnd.ms-excel.numberformat:@">'82131221211</td>
+                    <td>Jl.Ikan Bawal, Gg.Wahid, No.7</td>
+                    <td>adsssssssssssssssssssssssss</td>
+                    <td></td>
+                </tr>
+                            <tr>
+                    <td style="text-align: center;">8</td>
+                    <td>addddddddddd</td>
+                    <td>sdasda@asad.c</td>
+                    <!-- Tanda kutip satu (') di depan nomor telepon agar Excel tidak memotong angka 0 di depan -->
+                    <td style="vnd.ms-excel.numberformat:@">'82131221211</td>
+                    <td>Jl.Ikan Bawal, Gg.Wahid, No.7</td>
+                    <td>asddddddddddddddddddddd</td>
+                    <td></td>
+                </tr>
+                            <tr>
+                    <td style="text-align: center;">9</td>
+                    <td>Angga TheDev</td>
+                    <td>anggaagustio8@gmail.com</td>
+                    <!-- Tanda kutip satu (') di depan nomor telepon agar Excel tidak memotong angka 0 di depan -->
+                    <td style="vnd.ms-excel.numberformat:@">'82131221211</td>
+                    <td>sdfsdfsdf</td>
+                    <td>sdddddddddddddddddddddddddddddddddddd</td>
+                    <td></td>
+                </tr>
+                            <tr>
+                    <td style="text-align: center;">10</td>
+                    <td>Angga TheDev</td>
+                    <td>anggaagustio8@gmail.com</td>
+                    <!-- Tanda kutip satu (') di depan nomor telepon agar Excel tidak memotong angka 0 di depan -->
+                    <td style="vnd.ms-excel.numberformat:@">'82131221211</td>
+                    <td>Jl.Ikan Bawal, Gg.Wahid, No.7</td>
+                    <td>hhbjjjjjjjjjjjjjjjjjjj</td>
+                    <td></td>
+                </tr>
+                        </tbody>
+</table>

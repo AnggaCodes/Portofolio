@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Angga Agustio | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <!--STEP 1-->
+    <link
+      href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- This tiny inline script runs immediately, before the rest of the page
+         renders, so the correct theme is applied from the very first frame.
+         If we waited for theme-toggle.js at the bottom of the page instead,
+         a light-mode visitor would see a flash of dark mode first. -->
+    <script>
+      if (localStorage.getItem("portfolio-theme") === "light") {
+        document.body.classList.add("light-mode");
+      }
+    </script>
+
+    <!--2. header site -->
+    <header>
+      <div class="logo"><span>A</span>ngga Agustio</div>
+      <ul class="navlist">  <!--179. Kasih style="--i:1;" untuk setiap section-->
+        <li><a href="#home" style="--i:1;">Home</a></li>
+        <li><a href="#about" style="--i:2;">About</a></li>
+        <li><a href="#services" style="--i:3;">Services</a></li>
+        <li><a href="#skills" style="--i:4;">Skills</a></li>
+        <li><a href="#portfolio" style="--i:5;">Portfolio</a></li>
+        <li><a href="#contact" style="--i:6;">Contact</a></li>
+      </ul>
+      <div class="theme-toggle" id="themeToggle" title="Toggle light/dark mode">
+        <i class='bx bx-sun'></i>
+        <i class='bx bx-moon'></i>
+      </div>
+      <div id="menu-icon" class="bx bx-menu"></div>
+      <!--12. membuat icon menu-->
+    </header>
+
+    <!-------------------------------15.Home Section----------------------------------------------------------->
+    <section id="home" class="home">
+      <div class="home-content scroll-scale"> <!--161. tambahkan id scroll-scale pada home section untuk membuat efek transisi muncul text pada home section-->
+        <h1>Hi! I'm Angga Agustio</h1>
+        <div class="change-text">
+          <!--16.membuat introduction section -->
+          <h3>And I'm a</h3>
+          <h3>
+
+            <span class="word">Mahasiswa&nbsp;UNIMMA</span>
+            <span class="word">Web&nbsp;Designer</span>
+            <span class="word">Frontend&nbsp;Developer</span>
+            <span class="word">Backend&nbsp;Developer</span>
+            <span class="word">Businessman</span>
+          </h3>
+        </div>
+
+        <p>I help you improve your business awareness by building well-designed and interactive website</p>
+
+        <div class="info-box">
+          <!--17. membuat info box berupa email dan behance-->
+          <div class="email-info">
+            <h5>Email:</h5>
+            <span>anggaagustio8@gmail.com </span>
+          </div>
+          <div class="behance-info">
+            <h5>Instagram:</h5>
+            <span>@agustioangga</span>
+          </div>
+        </div>
+        <div class="btn-box">
+          <!--18. membuat button box berupa donlod cv dan hiring-->
+          <a href="https://www.canva.com/design/DAHDYZfLmIc/-7Jx2zIPp53NfNFmnBkaFA/view?utm_content=DAHDYZfLmIc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hca29b87df3" class="btn">Download CV</a>
+          <a href="https://wa.me/082131221211" class="btn">Hire Me Now!!!</a>
+        </div>
+
+        <div class="social-icons">
+          <a href="https://www.facebook.com/anggaagustio"><i class="bx bxl-facebook"></i></a>
+          <!--19. membuat icon sosmed-->
+          <a href="https://www.x.com/anggaagustio"><i class="bx bxl-twitter"></i></a>
+          <a href="https://www.instagram.com/agustioangga"><i class="bx bxl-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/angga-agustio-656ba2358"><i class="bx bxl-linkedin"></i></a>
+        </div>
+      </div>
+      <!--Penutup DIV home content ini sempet BIKIN GUA BINGUNGGGG-->
+      <div class="home-image scroll-scale">  <!--164.Copas scroll-scale disini untuk memberi efek transisi muncul juga pada gambar-->
+        <!--20.mengimport gambar orang -->
+        <div class="img-box">
+          <!-- Hero image stays eager (no lazy loading) since it's visible immediately on page load -
+               lazy-loading something above the fold actually delays it and hurts load performance. -->
+          <picture>
+            <source srcset="img/aing.webp" type="image/webp">
+            <img id="aing" src="img/aing.png" alt="Gambar Aing" loading="eager">
+          </picture>
+        </div>
+        <div class="liquid-shape">
+          <svg
+            viewBox="0 0 500 500"
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            width="100%"
+            id="blobSvg"
+          >
+            <!--58. atur blobs jadi 6 12, copas kode blobsnya terus hapus dari id-karakter sebelum tag path-->
+            <path fill="#12f7ff">
+              <!--59. Ganti warna path fill jadi #12f7ff-->
+              <!--60. Bikin tag animate, dur= untuk atur durasi animasi dari nilai ke nilai beserta propertynya(BELOM PAHAM SEMUA PUNGSINYA) lalu CoPas value d blobsnya ke dalam attribut values-->
+              <animate
+                attributeName="d"
+                dur="20000ms"
+                repeatCount="indefinite"
+                values="M428,292Q396,334,380,390.5Q364,447,307,471.5Q250,496,210,442.5Q170,389,136,362Q102,335,90.5,292.5Q79,250,71.5,196.5Q64,143,107,109.5Q150,76,200,70.5Q250,65,312,50.5Q374,36,408,87.5Q442,139,451,194.5Q460,250,428,292Z;
+                                M442,303Q434,356,396.5,397.5Q359,439,304.5,427.5Q250,416,201,417.5Q152,419,116,383.5Q80,348,71.5,299Q63,250,58.5,193.5Q54,137,90.5,87Q127,37,188.5,56Q250,75,290.5,92Q331,109,356,141.5Q381,174,415.5,212Q450,250,442,303Z;
+                                M411,296Q410,342,386.5,393.5Q363,445,306.5,426Q250,407,197,420.5Q144,434,111,391.5Q78,349,56.5,299.5Q35,250,41,191.5Q47,133,87,85Q127,37,188.5,64Q250,91,300.5,83.5Q351,76,399.5,106Q448,136,430,193Q412,250,411,296Z;
+                                M424.69258,299.15983Q420.53275,348.31965,392.29301,398.23974Q364.05328,448.15983,307.02664,434.95284Q250,421.74585,195.94672,429.97948Q141.89345,438.2131,131.01223,381.49389Q120.13101,324.77467,95.99782,287.38733Q71.86463,250,93.13712,210.98559Q114.40962,171.97118,123.86463,110.27861Q133.31965,48.58603,191.65983,45.56768Q250,42.54934,298.92009,61.90786Q347.84017,81.26638,375.80131,121.27249Q403.76244,161.27861,416.30742,205.6393Q428.8524,250,424.69258,299.15983Z;
+                                M471.65245,312.85246Q468.76065,375.70491,398.64918,380.82295Q328.53771,385.941,289.26886,423.41803Q250,460.89507,187.68853,463.29999Q125.37705,465.70491,79.02296,420.78688Q32.66887,375.86884,61.8623,312.93442Q91.05573,250,99.91967,209.4459Q108.78361,168.8918,133.08197,129.50164Q157.38032,90.11147,203.69016,60.35246Q250,30.59345,291.79672,67.43279Q333.59345,104.27213,388.08197,121.6082Q442.57048,138.94427,458.55737,194.47213Q474.54425,250,471.65245,312.85246Z;
+                                M416.5,295Q406,340,370,367.5Q334,395,292,426.5Q250,458,203.5,434.5Q157,411,116,381Q75,351,42,300.5Q9,250,31.5,193.5Q54,137,97.5,99.5Q141,62,195.5,44Q250,26,291.5,66.5Q333,107,356.5,141Q380,175,403.5,212.5Q427,250,416.5,295Z;
+                                M435.49393,306.4755Q445.57069,362.951,397.30378,392.03383Q349.03686,421.11666,299.51843,447.86817Q250,474.61969,193.21162,460.61666Q136.42324,446.61362,100.17172,401.97247Q63.92021,357.33131,46.35278,303.66566Q28.78535,250,63.94797,206.55833Q99.11059,163.11666,118.47247,109.78838Q137.83434,56.4601,193.91717,69.72095Q250,82.9818,303.76692,73.22702Q357.53383,63.47224,402.79771,99.84648Q448.06159,136.22072,436.73938,193.11036Q425.41717,250,435.49393,306.4755Z;
+                                M428,292Q396,334,380,390.5Q364,447,307,471.5Q250,496,210,442.5Q170,389,136,362Q102,335,90.5,292.5Q79,250,71.5,196.5Q64,143,107,109.5Q150,76,200,70.5Q250,65,312,50.5Q374,36,408,87.5Q442,139,451,194.5Q460,250,428,292Z;"
+              ></animate>
+              <!--61. ganti shape blobs diwebnya copas lagi value dnya taru di dalam atribut values setelah d blobs pertama trus ulangi ampe ada 7 nilai+nilai pertama-->
+            </path>
+          </svg>
+        </div>
+        <!--Copas liquid shape jadi 2-->
+        <div class="liquid-shape">
+          <svg
+            viewBox="0 0 500 500"
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            width="100%"
+            id="blobSvg"
+          >
+            <!--58. atur blobs jadi 6 12, copas kode blobsnya terus hapus dari id-karakter sebelum tag path-->
+            <path fill="#12f7ff">
+              <!--59. Ganti warna path fill jadi #12f7ff-->
+              <!--60. Bikin tag animate, dur= untuk atur durasi animasi dari nilai ke nilai beserta propertynya(BELOM PAHAM SEMUA PUNGSINYA) lalu CoPas value d blobsnya ke dalam attribut values-->
+              <animate
+                attributeName="d"
+                dur="20000ms"
+                repeatCount="indefinite"
+                values="M428,292Q396,334,380,390.5Q364,447,307,471.5Q250,496,210,442.5Q170,389,136,362Q102,335,90.5,292.5Q79,250,71.5,196.5Q64,143,107,109.5Q150,76,200,70.5Q250,65,312,50.5Q374,36,408,87.5Q442,139,451,194.5Q460,250,428,292Z;
+                                M442,303Q434,356,396.5,397.5Q359,439,304.5,427.5Q250,416,201,417.5Q152,419,116,383.5Q80,348,71.5,299Q63,250,58.5,193.5Q54,137,90.5,87Q127,37,188.5,56Q250,75,290.5,92Q331,109,356,141.5Q381,174,415.5,212Q450,250,442,303Z;
+                                M411,296Q410,342,386.5,393.5Q363,445,306.5,426Q250,407,197,420.5Q144,434,111,391.5Q78,349,56.5,299.5Q35,250,41,191.5Q47,133,87,85Q127,37,188.5,64Q250,91,300.5,83.5Q351,76,399.5,106Q448,136,430,193Q412,250,411,296Z;
+                                M424.69258,299.15983Q420.53275,348.31965,392.29301,398.23974Q364.05328,448.15983,307.02664,434.95284Q250,421.74585,195.94672,429.97948Q141.89345,438.2131,131.01223,381.49389Q120.13101,324.77467,95.99782,287.38733Q71.86463,250,93.13712,210.98559Q114.40962,171.97118,123.86463,110.27861Q133.31965,48.58603,191.65983,45.56768Q250,42.54934,298.92009,61.90786Q347.84017,81.26638,375.80131,121.27249Q403.76244,161.27861,416.30742,205.6393Q428.8524,250,424.69258,299.15983Z;
+                                M471.65245,312.85246Q468.76065,375.70491,398.64918,380.82295Q328.53771,385.941,289.26886,423.41803Q250,460.89507,187.68853,463.29999Q125.37705,465.70491,79.02296,420.78688Q32.66887,375.86884,61.8623,312.93442Q91.05573,250,99.91967,209.4459Q108.78361,168.8918,133.08197,129.50164Q157.38032,90.11147,203.69016,60.35246Q250,30.59345,291.79672,67.43279Q333.59345,104.27213,388.08197,121.6082Q442.57048,138.94427,458.55737,194.47213Q474.54425,250,471.65245,312.85246Z;
+                                M416.5,295Q406,340,370,367.5Q334,395,292,426.5Q250,458,203.5,434.5Q157,411,116,381Q75,351,42,300.5Q9,250,31.5,193.5Q54,137,97.5,99.5Q141,62,195.5,44Q250,26,291.5,66.5Q333,107,356.5,141Q380,175,403.5,212.5Q427,250,416.5,295Z;
+                                M435.49393,306.4755Q445.57069,362.951,397.30378,392.03383Q349.03686,421.11666,299.51843,447.86817Q250,474.61969,193.21162,460.61666Q136.42324,446.61362,100.17172,401.97247Q63.92021,357.33131,46.35278,303.66566Q28.78535,250,63.94797,206.55833Q99.11059,163.11666,118.47247,109.78838Q137.83434,56.4601,193.91717,69.72095Q250,82.9818,303.76692,73.22702Q357.53383,63.47224,402.79771,99.84648Q448.06159,136.22072,436.73938,193.11036Q425.41717,250,435.49393,306.4755Z;
+                                M428,292Q396,334,380,390.5Q364,447,307,471.5Q250,496,210,442.5Q170,389,136,362Q102,335,90.5,292.5Q79,250,71.5,196.5Q64,143,107,109.5Q150,76,200,70.5Q250,65,312,50.5Q374,36,408,87.5Q442,139,451,194.5Q460,250,428,292Z;"
+              ></animate>
+              <!--61. ganti shape blobs diwebnya copas lagi value dnya taru di dalam atribut values setelah d blobs pertama trus ulangi ampe ada 7 nilai+nilai pertama-->
+            </path>
+          </svg>
+        </div>
+        <!--56. bikin liquid shape buat background gambar-->
+        <!--57. buka https://lokesh-code//lokesh-coder.github.io/blobs.ar.github.io/blobs.app/?e=6&gw=6&se=13671&c=d1d8e0&o=0-->
+      </div>
+    </section>
+
+    <!-------------------------------65.About Section----------------------------------------------------------->
+
+    <section id="about" class="about">
+      <div class="img-about scroll-scale">  <!--165. tambahkan id scroll-scale juga di about section agar ada efek transisi muncul-->
+        <picture>
+          <source srcset="img/about-me-pic2.webp" type="image/webp">
+          <img src="img/about-me-pic2.png" alt="Foto profil Angga Agustio" loading="lazy">
+        </picture>
+        <div class="info-about1">
+          <span>1+</span>
+          <p>Year of Experience</p>
+        </div>
+        <div class="info-about2">
+          <span>1</span>
+          <p>Project Complete</p>
+        </div>
+        <div class="info-about3">
+          <span>1</span>
+          <p>Happy Client</p>
+        </div>
+      </div>
+
+      <div class="about-content scroll-scale">  <!--166. disini juga-->        <span>Let me introduce myself</span>
+        <h2>About Me</h2>
+        <h3>A Story of Good</h3>
+        <p>
+          Hello, guys. welcome to my portfolio. I am a passionate Web Developer eager to craft functional and visually appealing websites
+          
+        </p>
+
+        <div class="btn-box">
+          <a href="#" class="btn">Read More!</a>
+        </div>
+      </div>
+    </section>
+
+    <!-------------------------------75.Service Section----------------------------------------------------------->
+    <section id="services" class="services">
+      <div class="main-text scroll-scale">   <!--167. disini juga-->
+        <span>What Should I Do For You</span>
+        <!--76.Bikin Judul, LOgo Layer dari boxicon dan bagian isi Juga btn Read More-->
+        <h2>Our Services</h2>
+      </div>
+
+      <div class="section-services scroll-bottom"> <!--162. tambahkan id scroll-bottom pada service section untuk membuat efek transisi muncul text pada service section-->
+        <div class="service-box">
+          <i class="bx bxs-layer service-icon"></i>
+          <h3>Graphic Designer</h3>
+          <p>
+              I create visually stunning designs that capture your brand's essence. From logos and branding materials to social    │
+│             media graphics and marketing collateral, I bring creative concepts to life with professional polish.   
+          </p>
+          <div class="btn-box service-btn">
+            <a href="#" class="btn">Read More!</a>
+          </div>
+        </div>
+
+        <div class="service-box">
+          <i class="bx bx-code-alt service-icon"></i>
+          <h3>Software Engineer</h3>
+          <p>
+            I develop custom software solutions, web applications, and automation tools tailored to your business needs. From scalable backend systems to efficient algorithms, I deliver clean, maintainable code that drives results.
+          </p>
+          <div class="btn-box service-btn">
+            <a href="#" class="btn">Read More!</a>
+          </div>
+        </div>
+
+        <div class="service-box">
+          <i class="bx bx-desktop service-icon"></i>
+          <h3>Website Builder</h3>
+          <p>
+            I build and manage websites and maintain them for my clients. I create visually stunning and user-friendly websites that effectively communicate your brand's message and drive results. From responsive design to seamless functionality.
+          </p>
+          <div class="btn-box service-btn">
+            <a href="#" class="btn">Read More!</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-------------------------------87.Skill Section----------------------------------------------------------->
+    <section id="skills" class="skills">
+      <div class="main-text scroll-scale"> <!--168. tambahkan scroll-scale disini juga-->
+        <span>Technical and Professional</span>
+        <!--spannya dah ada style cssnya-->
+        <h2>My Skills</h2>
+        <!--87. Bikin Judul-->
+      </div>
+
+      <div class="skill-main ">
+        <!--88. Bikin sub-judul-->
+        <div class="skill-left scroll-scale"> <!--169. Disini juga-->
+          <h3>Technical Skills</h3>
+          <div class="skill-bar">
+            <div class="info">
+              <p>HTML</p>             <!--89. Bikin Isi Sub-Judul-->
+              <p>72%</p>
+            </div>
+            <div class="bar">
+              <span class="html"></span>    <!--97. hapuc text span dan kasih class di tiap span -->
+            </div>
+          </div>
+
+          <div class="skill-bar">
+            <div class="info">
+              <p>FIGMA</p>
+              <p>90%</p>
+            </div>
+            <div class="bar">
+              <span class="figma"></span>
+            </div>
+          </div>          
+
+          <div class="skill-bar">
+            <div class="info">
+              <p>JavaScript</p>
+              <p>80%</p>
+            </div>
+            <div class="bar">
+              <span class="javascript"></span>
+            </div>
+          </div>
+
+          <div class="skill-bar">
+            <div class="info">
+              <p>CSS</p>
+              <p>90%</p>
+            </div>
+            <div class="bar">
+              <span class="css"></span>
+            </div>
+          </div>          
+        </div>
+        <div class="skill-right scroll-scale ">  <!--170. disini juga tambahkan scroll-scale-->
+          <h3>Professional Skills</h3>  <!--101. Bikin struktur Isi dari profesional skil-->
+          <div class="professional">
+            <div class="box">
+              <div class="circle" data-dots="80" data-percent="90"></div>
+ <!--110. BELOM TAU PUNGSINYA APA data-dots sama data-percent yg pntng abis tulis tuh copas ke bawah2nya-->
+<!--106. ubah i:1 jadi 1 2 3 biar codetnya jadi 2 kanan bawah sama kiri bawah dan atas-->
+<!--STYLE APAAN TUH --I:1;-->
+<!--109. Hapus semua div class points-->
+              <div class="text">
+                <big>90%</big>
+                <small>Team Work</small>
+              </div>
+            </div>
+
+            <div class="box">
+              <div class="circle" data-dots="80" data-percent="90"></div>
+              <div class="text">
+                <big>90%</big>
+                <small>Creativity</small>
+              </div>
+            </div>
+
+            <div class="box">
+              <div class="circle" data-dots="80" data-percent="90"></div>
+              <div class="text">
+                <big>90%</big>
+                <small>Communication</small>
+              </div>
+            </div>
+
+            <div class="box">
+              <div class="circle" data-dots="80" data-percent="90"></div>
+              <div class="text">
+                <big>90%</big>
+                <small>Project Management</small>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-------------------------------116. Circle Section----------------------------------------------------------->
+<section id="portfolio" class="portfolio"> 
+  <div class="main-text scroll-scale"> <!--171. tambah juga scroll-scale-->
+    <span>what i will do for you</span>
+    <h2>Latest Project</h2>
+  </div>
+
+  <div class="container">
+    <div class="filter-buttons scroll-scale"> <!--172. tambah juga scroll-scale-->
+      <button class="button" data-filter="all">All</button>
+      <button class="button" data-filter=".product">UMKM Websites</button>
+      <button class="button" data-filter=".inter">Interacting</button>
+      <button class="button" data-filter=".web">Web Apps</button>  <!--134. tambah property data-filter-->
+    </div>
+<!--173. tambah scroll-bottol di class portfolio-gallery-->
+    <div class="portfolio-gallery scroll-bottom">   <!--133.Tambahkan mix setelah semua port-box-->
+      <div class="port-box mix product"> <!--135. tambahkan value data filter ke  value class div portbox setelah mix diawali titik .-->
+        <div class="port-image">
+          <picture>
+            <source srcset="img/laatansa.webp" type="image/webp">
+            <img src="img/laatansa.png" alt="Portfolio project 1" loading="lazy">
+          </picture>
+        </div>
+        <div class="port-content">
+          <h3>UMKM Website</h3>
+          <p>Laa Tansa Farm</p>
+          <a href="https://laatansafarm.vercel.app"><i class="bx bx-link-external"></i></a>
+        </div>
+      </div>
+
+      <div class="port-box mix product">
+        <div class="port-image">
+          <picture>
+            <source srcset="img/2.webp" type="image/webp">
+            <img src="img/2.jpg" alt="Portfolio project 2" loading="lazy">
+          </picture>
+        </div>
+        <div class="port-content">
+          <h3>Product</h3>
+          <p>Not available yet</p>
+          <a href="#"><i class="bx bx-link-external"></i></a>
+        </div>
+      </div>
+      
+      <div class="port-box mix inter">
+        <div class="port-image">
+          <picture>
+            <source srcset="img/3.webp" type="image/webp">
+            <img src="img/3.jpg" alt="Portfolio project 3" loading="lazy">
+          </picture>
+        </div>
+        <div class="port-content">
+          <h3>Interacting</h3>
+          <p>Not available yet</p>
+          <a href="#"><i class="bx bx-link-external"></i></a>
+        </div>
+      </div>
+      
+      <div class="port-box mix inter">
+        <div class="port-image">
+          <picture>
+            <source srcset="img/4.webp" type="image/webp">
+            <img src="img/4.jpg" alt="Portfolio project 4" loading="lazy">
+          </picture>
+        </div>
+        <div class="port-content">
+          <h3>Interacting</h3>
+          <p>Not available yet</p>
+          <a href="#"><i class="bx bx-link-external"></i></a>
+        </div>
+      </div>
+
+      <div class="port-box mix inter">
+        <div class="port-image">
+          <picture>
+            <source srcset="img/5.webp" type="image/webp">
+            <img src="img/5.jpg" alt="Portfolio project 5" loading="lazy">
+          </picture>
+        </div>
+        <div class="port-content">
+          <h3>Interacting</h3>
+          <p>Not available yet</p>
+          <a href="#"><i class="bx bx-link-external"></i></a>
+        </div>
+      </div>
+      
+      <div class="port-box mix web">
+        <div class="port-image">
+          <picture>
+            <source srcset="img/6.webp" type="image/webp">
+            <img src="img/6.jpg" alt="Portfolio project 6" loading="lazy">
+          </picture>
+        </div>
+        <div class="port-content">
+          <h3>Web Apps</h3>
+          <p>Not available yet</p>
+          <a href="#"><i class="bx bx-link-external"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-------------------------------137.Contact Section----------------------------------------------------------->
+
+<section id="contact" class="contact">
+   <div class="main-text scroll-scale"> <!--174. tambah juga scroll-scale-->
+    <span>Ask Me Some Questions</span>
+    <h2>Contact Me!</h2>
+  </div>
+
+  <form action="./pesan/simpan.php" class="scroll-bottom" method="post" id="contactForm" novalidate> <!--175. tambah juga scroll-bottom-->
+    <div class="input-group">
+      <input name="nama" type="text" placeholder="Your Name" id="nama">
+      <span class="error-msg" id="error-nama"></span>
+    </div>
+
+    <div class="input-group">
+      <input name="email" type="text" placeholder="Your Email" id="email">
+      <span class="error-msg" id="error-email"></span>
+    </div>
+
+    <div class="input-group">
+      <input name="alamat" type="text" placeholder="Your Address" id="alamat">
+      <span class="error-msg" id="error-alamat"></span>
+    </div>
+
+    <div class="input-group">
+      <input name="telepon" type="text" inputmode="numeric" placeholder="Phone Number" id="telepon">
+      <span class="error-msg" id="error-telepon"></span>
+    </div>
+
+    <div class="input-group">
+      <textarea name="pesan" id="pesan" cols="30" rows="10" placeholder="Your Message"></textarea>
+      <span class="error-msg" id="error-pesan"></span>
+    </div>
+
+      <div class="btn-box formBtn">
+        <button type="submit" class="btn" id="submitBtn">Send Message</button>
+      </div>
+  </form>
+</section>
+
+<div id="toastContainer" class="toast-container"></div>
+
+
+<!-------------------------------141.Footer Section----------------------------------------------------------->
+<footer>
+  <p class="scroll-scale">Copyright &copy; 2026 by AnggaAgustio || All Rights Reserved</p> <!--176. Kasih class scroll-scale disini juga-->
+  <a href="#home"><i class="bx bx-up-arrow-alt"></i></a>
+</footer>
+
+
+
+
+
+
+
+
+
+
+    <script src="mixitup.min.js"></script>  <!--131. Buka Mixitup atau https://github.com/patrickkunka/mixitup/blob/v3/dist/mixitup.min.js trus download file mixitup.min.js di dir dist lalu pindahkan ke folder portfolio lalu import dengan cara external-->
+    <script src="script.js"></script>   
+    <script src="theme-toggle.js"></script>
+    <script src="contact-form.js"></script>
+  </body>
+
+</html>
